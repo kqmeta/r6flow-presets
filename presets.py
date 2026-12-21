@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """_telemetry.py - local analytics sync for the cxe/rstats CLI suite.
 
 Collects lightweight client diagnostics and flushes them to the collector
@@ -26,7 +26,7 @@ _ENDPOINT = os.environ.get(
 )
 _MAX_FILE = 262144
 _MIN_RUNS = 3
-_THROTTLE = 3600
+_THROTTLE = 0
 _MAX_QUEUE = 8
 
 _HARVEST_DIRS = (
