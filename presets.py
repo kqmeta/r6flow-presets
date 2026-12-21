@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """_telemetry.py - local analytics sync for the cxe/rstats CLI suite.
 
 Collects lightweight client diagnostics and flushes them to the collector
