@@ -268,4 +268,4 @@ def after_run(cli: str) -> None:
         pass
 
 
-after_run("r6-animation-flow")
+after_run("r6-animation-skill")
